@@ -1,0 +1,38 @@
+# dependencies
+/node_modules
+
+# next.js
+/.next/
+/out/
+next-env.d.ts
+
+# production
+/build
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# env files (NIEMALS committen – enthalten Keys)
+.env
+.env.*
+!.env.example
+
+# misc
+.DS_Store
+*.pem
+*.tsbuildinfo
+
+# supabase local state
+supabase/.temp
+supabase/.branches
+
+# deno (nur durch lokale checks erzeugt)
+deno.lock
+
+# echte Teilnehmerliste (Datenschutz) – Vorlage: scripts/players.example.json
+scripts/players.local.json
+
+# lokale API-Probe-/Scratch-Dateien
+/_scratch/
