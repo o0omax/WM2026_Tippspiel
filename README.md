@@ -10,8 +10,6 @@ einem Demo-Modus mit **Zeitreise**: Du springst an einen beliebigen Zeitpunkt de
 Turniers, tippst offene Spiele und siehst die Tabelle exakt so, wie sie in diesem
 Moment aussah.
 
-> 🔗 **Live-Demo:** `<LINK EINFÜGEN>`
-
 | Tippen | Tabelle | Zeitreise | Auswertung |
 |:---:|:---:|:---:|:---:|
 | <img src="docs/screenshots/tippen.jpg" width="200" alt="Offenes Spiel mit Quoten für 1/X/2 und Handicap"> | <img src="docs/screenshots/tabelle.jpg" width="200" alt="Tabelle zum simulierten Zeitpunkt"> | <img src="docs/screenshots/zeitreise.jpg" width="200" alt="Zeitreise-Switcher mit Turnierphasen und Slider"> | <img src="docs/screenshots/auswertung.jpg" width="200" alt="Endstand und Wettkasse zum Turnierende"> |
