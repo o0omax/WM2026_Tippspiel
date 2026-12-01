@@ -1,7 +1,6 @@
 # SPEC.md – WM 2026 Tipprunde (vollständige Anforderungen)
 
-> Gesamtbild des Projekts. Claude Code liest dies als Kontext; gebaut wird in Phasen
-> (siehe Abschnitt "Bau-Reihenfolge"). Kurzer Dauerkontext steht in `CLAUDE.md`.
+> Gesamtbild des Projekts. Gebaut wurde in Phasen (siehe Abschnitt "Bau-Reihenfolge").
 
 ---
 
@@ -119,8 +118,6 @@ Regeln:
   - API-Football (api-sports.io v3) → Ergebnisse, Scorer, Assists, Bracket. 100 req/Tag.
 - API-Keys als Supabase Secrets: `ODDS_API_KEY`, `API_FOOTBALL_KEY`. Im Code via
   `Deno.env.get(...)`. Niemals im Frontend/Repo.
-- API-Dokumentation liegt lokal in `API_Football_Documentation/` und
-  `ODDSAPI_Documentation/` – vor API-Code dort nachschlagen.
 
 ---
 

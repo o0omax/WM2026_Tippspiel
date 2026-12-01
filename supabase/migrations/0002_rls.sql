@@ -42,7 +42,7 @@ as $$
 $$;
 
 -- =============================================================================
--- RLS aktivieren (Pflicht auf allen Tabellen, CLAUDE.md)
+-- RLS aktivieren (Pflicht auf allen Tabellen)
 -- =============================================================================
 alter table public.players           enable row level security;
 alter table public.matches           enable row level security;
